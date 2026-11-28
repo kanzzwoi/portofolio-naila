@@ -1,4 +1,4 @@
-# 🌐 Personal Portfolio - Muhammad Furqon
+# 🌐 Personal Portfolio - Fahda Naila Putri
 
 Website portofolio pribadi yang interaktif, elegan, dan responsif. Dibangun menggunakan HTML5, Tailwind CSS, dan Vanilla JavaScript dengan gaya visual glassmorphic modern.
 
@@ -17,7 +17,7 @@ PREVIEW: [portofolio-kanz.netlify.app](https://portofolio-kanz.netlify.app)
 ## 📂 Struktur Folder Proyek
 
 ```text
-portfolio-furqon/
+portfolio-naila/
 ├── index.html              # File HTML utama (struktur elemen & konten)
 ├── README.md               # Dokumentasi proyek
 ├── css/
@@ -58,7 +58,7 @@ Proyek ini adalah *static website* (HTML/CSS/JS murni), sehingga sangat mudah da
 
 ### 3. Netlify (`*.netlify.app`)
 1. Login ke [Netlify](https://www.netlify.com/).
-2. Drag & Drop folder proyek `portfolio-furqon` langsung ke dashboard Netlify (atau hubungkan via akun GitHub/Git provider).
+2. Drag & Drop folder proyek `portfolio-naila` langsung ke dashboard Netlify (atau hubungkan via akun GitHub/Git provider).
 3. Netlify akan otomatis melakukan build dan memberikan URL domain `*.netlify.app`.
 
 ---
