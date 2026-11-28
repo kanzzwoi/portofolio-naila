@@ -9,7 +9,8 @@ PREVIEW: [portofolio-kanz.netlify.app](https://portofolio-kanz.netlify.app)
 ## ✨ Fitur Utama
 
 - **Glassmorphic UI Design**: Tampilan visual modern berbasis transparansi dan efek blur (`backdrop-filter`) di atas latar belakang kustom.
-- **Dynamic Header Morphing**: Animasi header profil yang bertransisi secara mulus—mengecil dan berpindah posisi—saat navigasi berpindah dari tab **Home** ke tab lain (**About**, **Love**, **Contact**).
+- **Dynamic Header Morphing**: Animasi header profil yang bertransisi secara mulus—mengecil dan berpindah posisi—saat navigasi berpindah dari tab **Home** ke tab lain (**About**, **World**, **K-Drama**).
+- **WhatsApp Notification**: Notifikasi pesan melayang dari Fahda Naila Putri ("hai, welcome ya👋" lalu "makasih udah mampir") dengan suara notifikasi lokal (`assets/notif.mp3`), animasi *slide-down*, dan gesture *swipe-to-dismiss* maupun tap/klik untuk menutup pesan.
 - **Mobile-Optimized Layout**: Pengaturan tata letak khusus (`100dvh`) yang mencegah *scroll bounce* serta masalah *glitch zoom* pada browser ponsel.
 
 ---
@@ -22,8 +23,10 @@ portfolio-naila/
 ├── README.md               # Dokumentasi proyek
 ├── css/
 │   └── style.css           # Custom CSS, efek glassmorphism, & animasi header
+├── assets/               # Gambar & suara lokal (background, foto profil, MY WORLD, poster K-Drama, suara notif)
 └── js/
-    └── tabs.js             # Buat perpindahan tab & animasi morphing header
+    ├── tabs.js             # Buat perpindahan tab & animasi morphing header
+    └── notification.js     # Buat notifikasi WhatsApp, kontrol audio, & gesture swipe
 ```
 
 ---
