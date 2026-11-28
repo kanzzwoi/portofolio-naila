@@ -1,6 +1,6 @@
 # 🌐 Personal Portfolio - Muhammad Furqon
 
-Website portofolio pribadi yang interaktif, elegan, dan responsif. Dibangun menggunakan HTML5, Tailwind CSS, dan Vanilla JavaScript dengan gaya visual glassmorphic modern serta simulasi notifikasi pesan interaktif.
+Website portofolio pribadi yang interaktif, elegan, dan responsif. Dibangun menggunakan HTML5, Tailwind CSS, dan Vanilla JavaScript dengan gaya visual glassmorphic modern.
 
 PREVIEW: [portofolio-kanz.netlify.app](https://portofolio-kanz.netlify.app)
 
@@ -10,10 +10,6 @@ PREVIEW: [portofolio-kanz.netlify.app](https://portofolio-kanz.netlify.app)
 
 - **Glassmorphic UI Design**: Tampilan visual modern berbasis transparansi dan efek blur (`backdrop-filter`) di atas latar belakang kustom.
 - **Dynamic Header Morphing**: Animasi header profil yang bertransisi secara mulus—mengecil dan berpindah posisi—saat navigasi berpindah dari tab **Home** ke tab lain (**About**, **Love**, **Contact**).
-- **WhatsApp Notification Simulator**: Simulasi notifikasi pesan melayang yang dilengkapi dengan:
-  - Efek suara notifikasi otomatis (*audio preloader*).
-  - Animasi *slide-down* saat pesan muncul.
-  - Dukungan gesture *swipe-to-dismiss* (dapat diusap ke samping pada layar sentuh) maupun tap/klik untuk menutup pesan.
 - **Mobile-Optimized Layout**: Pengaturan tata letak khusus (`100dvh`) yang mencegah *scroll bounce* serta masalah *glitch zoom* pada browser ponsel.
 
 ---
@@ -27,8 +23,7 @@ portfolio-furqon/
 ├── css/
 │   └── style.css           # Custom CSS, efek glassmorphism, & animasi header
 └── js/
-    ├── tabs.js             # Buat perpindahan tab & animasi morphing header
-    └── notification.js     # Buat notifikasi WhatsApp, kontrol audio, & gesture swipe
+    └── tabs.js             # Buat perpindahan tab & animasi morphing header
 ```
 
 ---
@@ -39,7 +34,7 @@ portfolio-furqon/
 - **Tailwind CSS (CDN)**: Framework CSS utilitas untuk styling dan tata letak responsif.
 - **FontAwesome 6.5.1**: Icon set untuk navigasi dan media sosial.
 - **Google Fonts (Poppins)**: Typography utama halaman.
-- **Vanilla JavaScript**: Manipulasi DOM untuk sistem tab, notifikasi, dan kontrol audio.
+- **Vanilla JavaScript**: Manipulasi DOM untuk sistem tab.
 
 ---
 
