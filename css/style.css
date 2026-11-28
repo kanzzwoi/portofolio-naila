@@ -4,6 +4,13 @@
     -webkit-tap-highlight-color: transparent;
 }
 
+html {
+    /* Warna dasar dari bagian bawah foto background, supaya tidak ada
+       strip putih kalau lapis background belum menutup seluruh layar
+       (mis. saat toolbar browser HP muncul/hilang). */
+    background-color: #7d8297;
+}
+
 html, body {
     height: 100%;
     overflow: hidden;
@@ -24,8 +31,12 @@ html, body {
 .bg-leaves-container::before {
     content: '';
     position: fixed;
-    inset: 0;
+    /* Sengaja dilebihkan 64px ke semua sisi: di Chrome HP, lapis fixed
+       kadang tidak ikut membesar saat toolbar browser muncul/hilang,
+       sehingga menyisakan strip kosong di bawah. Overscan ini menutupnya. */
+    inset: -64px;
     background-image: url('../assets/bg.webp');
+    background-color: #7d8297;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
